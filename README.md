@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/hafez1234/ODE-Python-Book/actions/workflows/tests.yml/badge.svg)](https://github.com/hafez1234/ODE-Python-Book/actions/workflows/tests.yml)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE.md)
-<!-- بعد أول إصدار على Zenodo: أضف هنا شارة DOI التي يعطيها Zenodo -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24510923.svg)](https://doi.org/10.5281/zenodo.24510923)
 
 **تأليف:** د. محمد عبد العزيز (جامعة النيلين) — د. حافظ إبراهيم (جامعة إفريقيا العالمية، وجامعة كمبالا الدولية)
 
@@ -63,7 +63,7 @@ python check_all.py --notebooks  # والدفاتر أيضاً
 التصويبات المعروفة في [ERRATA.md](ERRATA.md). إن وجدت خطأً في الكتاب أو في برنامج فافتح بلاغاً (Issue) واذكر الصفحة أو اسم الملف.
 
 ## الاستشهاد
-للاستشهاد بالمواد المرافقة استعمل زر «Cite this repository» في هذه الصفحة (من الملف `CITATION.cff`)، أو معرّف DOI الذي يمنحه Zenodo لكل إصدار.
+للاستشهاد بالمواد المرافقة استعمل زر «Cite this repository» في هذه الصفحة (من الملف `CITATION.cff`)، أو المعرّف الدائم [doi:10.5281/zenodo.24510923](https://doi.org/10.5281/zenodo.24510923) الذي يشير دائماً إلى أحدث إصدار.
 
 ## الترخيص
 الكتاب ومواده المرافقة مرخصة بموجب رخصة المشاع الإبداعي **CC BY-NC-SA 4.0** (نسب المصنف – غير تجاري – الترخيص بالمثل). © 2026 المؤلفان.
