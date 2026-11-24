@@ -1,0 +1,12 @@
+{
+  "title": "Ordinary Differential Equations with Python: Theory, Modeling and Computation — companion programs, notebooks and solutions",
+  "upload_type": "software",
+  "description": "<p>Companion materials for the Arabic undergraduate textbook <em>Ordinary Differential Equations with Python: Theory, Modeling and Computation</em> (المعادلات التفاضلية العادية مع بايثون: النظرية والنمذجة والحساب). The repository contains all 137 Python programs of the book, one Jupyter notebook per chapter (runnable in Google Colab), and worked solutions to the programming exercises.</p>",
+  "creators": [
+    {"name": "Abdelaziz, Mohamed", "affiliation": "Al-Neelain University"},
+    {"name": "Ibrahim, Hafez", "affiliation": "International University of Africa; Kampala International University"}
+  ],
+  "license": "cc-by-nc-sa-4.0",
+  "language": "ara",
+  "keywords": ["ordinary differential equations", "Python", "mathematical modelling", "Arabic textbook", "SciPy", "SymPy", "Jupyter"]
+}

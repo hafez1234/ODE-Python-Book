@@ -1,0 +1,9 @@
+# مكتبات تشغيل برامج الكتاب ودفاتره (pip install -r requirements.txt)
+# جُرّبت المخرجات المطبوعة في الكتاب بالإصدارات المذكورة في requirements-lock.txt
+# وبـ NumPy 2.2 / SciPy 1.15 كذلك، فتطابقت حرفاً بحرف.
+numpy>=1.24,<3
+scipy>=1.11,<2
+sympy>=1.12,<2
+matplotlib>=3.7,<4
+pillow>=9.0
+jupyter

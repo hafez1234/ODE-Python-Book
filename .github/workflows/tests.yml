@@ -1,0 +1,36 @@
+# يشغّل كل برامج الكتاب وحلول التمارين ودفاتره عند كل تحديث، وشهرياً لاكتشاف أثر الإصدارات الجديدة من المكتبات.
+# Runs every program, solution and notebook on each push, and monthly to catch breaking library releases.
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 1 * *"
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: oldest-tested
+            python: "3.11"
+            deps: "numpy==2.2.* scipy==1.15.* sympy==1.13.* matplotlib==3.10.* pillow"
+          - name: latest
+            python: "3.13"
+            deps: "-r requirements.txt"
+    name: ${{ matrix.name }} (Python ${{ matrix.python }})
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install libraries
+        run: |
+          python -m pip install --upgrade pip
+          pip install ${{ matrix.deps }} nbclient ipykernel nbformat
+      - name: Run programs, solutions and notebooks
+        run: python check_all.py --notebooks

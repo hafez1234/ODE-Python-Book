@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+*.png
+*.gif
+*.pdf
+.DS_Store
+Thumbs.db

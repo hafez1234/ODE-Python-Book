@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "إذا استعملت هذه المواد فاستشهد بها كما يلي / If you use these materials, please cite them as below."
+title: "Ordinary Differential Equations with Python: Theory, Modeling and Computation — companion programs, notebooks and solutions"
+type: software
+authors:
+  - family-names: Abdelaziz
+    given-names: Mohamed
+    affiliation: "Al-Neelain University"
+  - family-names: Ibrahim
+    given-names: Hafez
+    affiliation: "International University of Africa; Kampala International University"
+version: "1.0"
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/hafez1234/ODE-Python-Book"
+keywords:
+  - ordinary differential equations
+  - Python
+  - mathematical modelling
+  - Arabic textbook
+  - SciPy
+  - SymPy

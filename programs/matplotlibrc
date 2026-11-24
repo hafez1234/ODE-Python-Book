@@ -1,0 +1,26 @@
+# نمط الرسومات الموحّد للكتاب (يُقرأ تلقائياً عند التشغيل من مجلد code)
+figure.figsize      : 6.2, 3.7
+figure.dpi          : 110
+savefig.dpi         : 200
+font.family         : serif
+font.serif          : TeX Gyre Termes, Times New Roman, DejaVu Serif
+font.size           : 11
+mathtext.fontset    : stix
+axes.titlesize      : 12
+axes.labelsize      : 12
+axes.edgecolor      : 444444
+axes.linewidth      : 0.8
+axes.grid           : True
+axes.spines.top     : False
+axes.spines.right   : False
+axes.prop_cycle     : cycler('color', ['1B3A5C', 'D9731A', '2E7D5B', '9B2335', '306998', '7B3FA0', '8D6E3F'])
+grid.color          : DDDDDD
+grid.linestyle      : -
+grid.linewidth      : 0.5
+lines.linewidth     : 2.0
+legend.frameon      : True
+legend.framealpha   : 0.92
+legend.edgecolor    : CCCCCC
+legend.fontsize     : 10
+xtick.labelsize     : 10
+ytick.labelsize     : 10
