@@ -13,7 +13,7 @@ def var_params(y1, y2, f):
 problems = [
     ("y'' + y = tan x",           sp.cos(x), sp.sin(x), sp.tan(x)),
     ("y'' - 3y' + 2y = sin(e^-x)", sp.exp(x), sp.exp(2 * x), sp.sin(sp.exp(-x))),
-    ("y'' + 2y' + y = e^-x / x",  sp.exp(-x), x * sp.exp(-x), sp.exp(-x) / x),
+    ("y'' + 4y' + 4y = 3x e^-2x",  sp.exp(-2 * x), x * sp.exp(-2 * x), 3 * x * sp.exp(-2 * x)),
 ]
 for name, y1, y2, f in problems:
     W, yp = var_params(y1, y2, f)

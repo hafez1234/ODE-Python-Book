@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 L, R, C, E0 = 1.0, 20.0, 0.002, 100.0
-t = np.linspace(0, 0.6, 600)
+t = np.linspace(0, 0.6, 6001)                              # شبكة دقيقة لتحديد زمن القمة
 i = 5 * np.exp(-10 * t) * np.sin(20 * t)                   # التيار من المثال
 print(f"max current = {i.max():.3f} A at t = {t[i.argmax()]:.4f} s")
 

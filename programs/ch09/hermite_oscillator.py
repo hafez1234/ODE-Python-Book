@@ -12,7 +12,7 @@ for n in range(5):
     print(f"H{n} = {sp.expand(H)}    residual = {res}")
 
 # جزيء HCl : عدد الموجة للامتصاص 2886 cm^-1
-mu = 35 / 36 * 1.66054e-27
+mu = 1.007825 * 34.968853 / (1.007825 + 34.968853) * 1.66054e-27   # الكتلة المختزلة لـ H-35Cl
 w = 2 * pi * 2.998e10 * 2886
 print(f"HCl: omega = {w:.3e} rad/s, force constant k = mu w^2 = {mu * w**2:.0f} N/m")
 
