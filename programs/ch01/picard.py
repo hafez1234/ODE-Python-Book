@@ -15,6 +15,7 @@ exact = 2 * sp.exp(x) - x - 1
 print("Taylor of exact:", sp.series(exact, x, 0, 6))
 
 X = np.linspace(0, 2, 200)
+# phi_0 ثابتة فتُرجع lambdify عدداً واحداً؛ الضرب في ones_like يجعله مصفوفة بطول X
 for n, p in enumerate(iterates):
     plt.plot(X, sp.lambdify(x, p)(X) * np.ones_like(X), lw=1.3, label=f"$\\phi_{n}$")
 plt.plot(X, 2 * np.exp(X) - X - 1, "k--", lw=2.2, label="exact")
